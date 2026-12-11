@@ -26,11 +26,11 @@ Buy me a coffee ☕️ or beer 🍺 to say thanks for my open source contributio
 
 #### Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. 🔒 Labeled issue [#8247](https://github.com/reflex-dev/reflex/issues/8247) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-2. ❗ Opened issue [#8247](https://github.com/reflex-dev/reflex/issues/8247) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-3. 🔒 Labeled issue [#8245](https://github.com/reflex-dev/reflex/issues/8245) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-4. 🗣 Commented on [#8125](https://github.com/reflex-dev/reflex/pull/8125#issuecomment-7567478033) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-5. ❌ Merged PR [#8212](undefined) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+1. 🗣 Commented on [#8253](https://github.com/reflex-dev/reflex/pull/8253#issuecomment-7607651605) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+2. ❌ Labeled PR [#8253](undefined) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+3. ❌ Assigned PR [#8253](undefined) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+4. 💪 Opened PR [#8253](undefined) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+5. 🗣 Commented on [#4532](https://github.com/reflex-dev/reflex/issues/4532#issuecomment-7607344411) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
 <!--END_SECTION:activity-->
 
 
