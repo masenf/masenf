@@ -29,8 +29,8 @@ Buy me a coffee ☕️ or beer 🍺 to say thanks for my open source contributio
 1. ❌ Assigned PR [#91](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
 2. 💪 Opened PR [#91](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
 3. ❌ Labeled PR [#8460](undefined) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-4. ❗ Opened issue [#8377](https://github.com/reflex-dev/reflex/issues/8377) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-5. ❌ Closed PR [#8376](undefined) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+4. 🔒 Labeled issue [#8377](https://github.com/reflex-dev/reflex/issues/8377) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+5. ❗ Opened issue [#8377](https://github.com/reflex-dev/reflex/issues/8377) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
 <!--END_SECTION:activity-->
 
 
