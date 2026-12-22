@@ -26,11 +26,11 @@ Buy me a coffee ☕️ or beer 🍺 to say thanks for my open source contributio
 
 #### Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. ❌ Assigned PR [#91](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
-2. 💪 Opened PR [#91](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
-3. ❌ Labeled PR [#8460](undefined) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-4. 🔒 Labeled issue [#8377](https://github.com/reflex-dev/reflex/issues/8377) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-5. ❗ Opened issue [#8377](https://github.com/reflex-dev/reflex/issues/8377) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+1. ❌ Merged PR [#8460](undefined) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+2. ❌ Assigned PR [#97](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
+3. 💪 Opened PR [#97](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
+4. ❌ Assigned PR [#96](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
+5. 💪 Opened PR [#96](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
 <!--END_SECTION:activity-->
 
 
