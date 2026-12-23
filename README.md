@@ -26,11 +26,11 @@ Buy me a coffee ☕️ or beer 🍺 to say thanks for my open source contributio
 
 #### Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. 🔒 Labeled issue [#8477](https://github.com/reflex-dev/reflex/issues/8477) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-2. ❗ Opened issue [#8477](https://github.com/reflex-dev/reflex/issues/8477) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-3. 🔒 Labeled issue [#8476](https://github.com/reflex-dev/reflex/issues/8476) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-4. ❗ Opened issue [#8453](https://github.com/reflex-dev/reflex/issues/8453) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-5. 💪 Opened PR [#8452](undefined) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+1. ❌ Assigned PR [#98](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
+2. 💪 Opened PR [#98](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
+3. ❌ Merged PR [#97](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
+4. 🔒 Labeled issue [#8477](https://github.com/reflex-dev/reflex/issues/8477) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+5. 🗣 Commented on [#8410](https://github.com/reflex-dev/reflex/issues/8410#issuecomment-7930393950) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
 <!--END_SECTION:activity-->
 
 
