@@ -26,11 +26,11 @@ Buy me a coffee ☕️ or beer 🍺 to say thanks for my open source contributio
 
 #### Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#6](undefined) in [masenf/kf7hvm-codeplug](https://github.com/masenf/kf7hvm-codeplug)
-2. 💪 Opened PR [#6](undefined) in [masenf/kf7hvm-codeplug](https://github.com/masenf/kf7hvm-codeplug)
-3. ❌ Merged PR [#19](undefined) in [mycodeplug/example-codeplug](https://github.com/mycodeplug/example-codeplug)
-4. ❗ Opened issue [#8523](https://github.com/reflex-dev/reflex/issues/8523) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-5. ❌ Merged PR [#125](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+1. ❗ Opened issue [#8525](https://github.com/reflex-dev/reflex/issues/8525) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
+2. ❌ Merged PR [#6](undefined) in [masenf/kf7hvm-codeplug](https://github.com/masenf/kf7hvm-codeplug)
+3. 💪 Opened PR [#6](undefined) in [masenf/kf7hvm-codeplug](https://github.com/masenf/kf7hvm-codeplug)
+4. ❌ Merged PR [#19](undefined) in [mycodeplug/example-codeplug](https://github.com/mycodeplug/example-codeplug)
+5. ❗ Opened issue [#8523](https://github.com/reflex-dev/reflex/issues/8523) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
 <!--END_SECTION:activity-->
 
 
