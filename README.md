@@ -26,11 +26,11 @@ Buy me a coffee ☕️ or beer 🍺 to say thanks for my open source contributio
 
 #### Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#5](undefined) in [nw7ra/kenwood-base](https://github.com/nw7ra/kenwood-base)
-2. ❌ Merged PR [#4](undefined) in [nw7ra/kenwood-base](https://github.com/nw7ra/kenwood-base)
-3. ❌ Assigned PR [#5](undefined) in [nw7ra/kenwood-base](https://github.com/nw7ra/kenwood-base)
-4. 💪 Opened PR [#5](undefined) in [nw7ra/kenwood-base](https://github.com/nw7ra/kenwood-base)
-5. ❌ Assigned PR [#4](undefined) in [nw7ra/kenwood-base](https://github.com/nw7ra/kenwood-base)
+1. ❌ Assigned PR [#20](undefined) in [mycodeplug/example-codeplug](https://github.com/mycodeplug/example-codeplug)
+2. 💪 Opened PR [#20](undefined) in [mycodeplug/example-codeplug](https://github.com/mycodeplug/example-codeplug)
+3. ❌ Assigned PR [#126](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+4. 💪 Opened PR [#126](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+5. ❌ Merged PR [#5](undefined) in [nw7ra/kenwood-base](https://github.com/nw7ra/kenwood-base)
 <!--END_SECTION:activity-->
 
 
