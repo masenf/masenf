@@ -26,11 +26,11 @@ Buy me a coffee ☕️ or beer 🍺 to say thanks for my open source contributio
 
 #### Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#120](https://github.com/mycodeplug/dzcb/issues/120) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
-2. ❌ Assigned PR [#20](undefined) in [mycodeplug/example-codeplug](https://github.com/mycodeplug/example-codeplug)
-3. 💪 Opened PR [#20](undefined) in [mycodeplug/example-codeplug](https://github.com/mycodeplug/example-codeplug)
-4. ❌ Assigned PR [#126](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
-5. 💪 Opened PR [#126](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+1. 🚀 Published release [0.4.2](https://github.com/mycodeplug/dzcb/releases/tag/0.4.2) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+2. ❌ Merged PR [#126](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+3. 🔒 Closed issue [#121](https://github.com/mycodeplug/dzcb/issues/121) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+4. 🔒 Closed issue [#120](https://github.com/mycodeplug/dzcb/issues/120) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+5. ❌ Assigned PR [#20](undefined) in [mycodeplug/example-codeplug](https://github.com/mycodeplug/example-codeplug)
 <!--END_SECTION:activity-->
 
 
