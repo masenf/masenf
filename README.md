@@ -26,11 +26,11 @@ Buy me a coffee ☕️ or beer 🍺 to say thanks for my open source contributio
 
 #### Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#8569](https://github.com/reflex-dev/reflex/issues/8569) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-2. 🔒 Labeled issue [#8568](https://github.com/reflex-dev/reflex/issues/8568) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-3. ❗ Opened issue [#8568](https://github.com/reflex-dev/reflex/issues/8568) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
-4. ❌ Merged PR [#7](undefined) in [masenf/kf7hvm-codeplug](https://github.com/masenf/kf7hvm-codeplug)
-5. 💪 Opened PR [#7](undefined) in [masenf/kf7hvm-codeplug](https://github.com/masenf/kf7hvm-codeplug)
+1. ❌ Assigned PR [#104](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
+2. 💪 Opened PR [#104](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
+3. ❌ Assigned PR [#36](undefined) in [python-aprs/base-aprs-client](https://github.com/python-aprs/base-aprs-client)
+4. 💪 Opened PR [#36](undefined) in [python-aprs/base-aprs-client](https://github.com/python-aprs/base-aprs-client)
+5. ❗ Opened issue [#8569](https://github.com/reflex-dev/reflex/issues/8569) in [reflex-dev/reflex](https://github.com/reflex-dev/reflex)
 <!--END_SECTION:activity-->
 
 
