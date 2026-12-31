@@ -26,11 +26,11 @@ Buy me a coffee ☕️ or beer 🍺 to say thanks for my open source contributio
 
 #### Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.3.0](https://github.com/python-aprs/sdr-scanner/releases/tag/v1.3.0) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
-2. ❌ Merged PR [#112](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
-3. ❌ Merged PR [#107](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
-4. ❌ Assigned PR [#112](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
-5. 💪 Opened PR [#112](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
+1. 🚀 Published release [0.4.3](https://github.com/mycodeplug/dzcb/releases/tag/0.4.3) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+2. ❌ Merged PR [#133](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+3. ❌ Merged PR [#132](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+4. ❌ Merged PR [#131](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+5. ❌ Assigned PR [#133](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
 <!--END_SECTION:activity-->
 
 
