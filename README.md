@@ -26,11 +26,11 @@ Buy me a coffee ☕️ or beer 🍺 to say thanks for my open source contributio
 
 #### Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. 🚀 Published release [0.4.3](https://github.com/mycodeplug/dzcb/releases/tag/0.4.3) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
-2. ❌ Merged PR [#133](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
-3. ❌ Merged PR [#132](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
-4. ❌ Merged PR [#131](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
-5. ❌ Assigned PR [#133](undefined) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+1. 💪 Opened PR [#114](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
+2. ❌ Merged PR [#113](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
+3. 🗣 Commented on [#130](https://github.com/mycodeplug/dzcb/pull/130#issuecomment-8248571275) in [mycodeplug/dzcb](https://github.com/mycodeplug/dzcb)
+4. ❌ Assigned PR [#113](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
+5. 💪 Opened PR [#113](undefined) in [python-aprs/sdr-scanner](https://github.com/python-aprs/sdr-scanner)
 <!--END_SECTION:activity-->
 
 
